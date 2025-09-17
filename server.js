@@ -16,10 +16,11 @@ app.use(express.json());
 */
 
 const farms = [
-  { id: "farm-a", name: "Kisan Sugarcane Farm A", location: "Maharashtra" },
-  { id: "farm-b", name: "Kisan Sugarcane Farm B", location: "Uttar Pradesh" },
-  { id: "farm-c", name: "Kisan Greenhouse C", location: "Tamil Nadu" },
+  { id: "shubz", name: "Shubz", location: "Chiplun" },
+  { id: "shiv", name: "Shiv", location: "Baramati" },
+  { id: "shantanu", name: "Shantanu", location: "Pune" },
 ];
+
 
 function rand(min, max, fixed = 2) {
   return +((min + Math.random() * (max - min)).toFixed(fixed));
